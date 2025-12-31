@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Happy New Year Teacher Gogatz! 🎆</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #fff;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 60px 80px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+            border: 1px solid rgba(255,255,255,0.1);
+            max-width: 600px;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin: 0 0 20px;
+            background: linear-gradient(90deg, #ff6b6b, #feca57, #ff9ff3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 20px rgba(255,107,107,0.4);
+        }
+
+        .heart {
+            color: #ff4757;
+            font-size: 3rem;
+            animation: heartbeat 1.4s infinite;
+        }
+
+        p {
+            font-size: 1.6rem;
+            line-height: 1.6;
+            margin: 25px 0;
+            opacity: 0.95;
+        }
+
+        .thanks {
+            font-size: 1.8rem;
+            color: #ffeb3b;
+            margin-top: 40px;
+            font-weight: bold;
+            text-shadow: 0 0 10px rgba(255,235,59,0.6);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50%      { transform: translateY(-25px); }
+        }
+
+        @keyframes heartbeat {
+            0%, 100%   { transform: scale(1); }
+            50%        { transform: scale(1.3); }
+        }
+
+        /* Fireworks effect */
+        .firework {
+            position: absolute;
+            font-size: 4.5rem;
+            pointer-events: none;
+            opacity: 0;
+            animation: firework 6s infinite;
+            user-select: none;
+        }
+
+        @keyframes firework {
+            0%   { opacity: 0; transform: scale(0.2) translateY(120vh) rotate(0deg); }
+            15%  { opacity: 1; transform: scale(1.3) translateY(20vh) rotate(180deg); }
+            40%  { opacity: 0.95; transform: scale(1.5) translateY(-20vh); }
+            70%  { opacity: 0.6; transform: scale(1.1) translateY(-60vh); }
+            100% { opacity: 0; transform: scale(0.4) translateY(-140vh) rotate(1080deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Happy New Year</h1>
+        <h1>Teacher Gogatz <span class="heart"><3</span></h1>
+        
+        <p>Wish you a wonderful new year<br>
+           filled with fruitful success<br>
+           and excellent good health ♡</p>
+
+        <div class="thanks">I am ever grateful for your friendship :3</div>
+    </div>
+
+    <!-- Fireworks -->
+    <div class="firework" style="left:8%; animation-delay:0s;">🎆</div>
+    <div class="firework" style="left:22%; animation-delay:1.1s; color:#ffd700;">✨</div>
+    <div class="firework" style="left:40%; animation-delay:2.6s;">🎇</div>
+    <div class="firework" style="left:58%; animation-delay:0.8s; color:#ff6b6b;">💥</div>
+    <div class="firework" style="left:74%; animation-delay:3.2s;">🎆</div>
+    <div class="firework" style="left:89%; animation-delay:4.7s; color:#7bed9f;">✨</div>
+
+</body>
+</html>
